@@ -124,9 +124,7 @@ export default function Header() {
               <div
                 key={item.label}
                 ref={desktopDropdownRef}
-                className={`relative flex h-9 items-start ${
-                  desktopWeaponsOpen ? "pb-24" : ""
-                }`}
+                className="relative flex h-9 items-center"
                 onMouseEnter={() => {
                   cancelClose();
                   setDesktopWeaponsOpen(true);
